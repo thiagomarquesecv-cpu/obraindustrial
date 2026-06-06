@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Obras Industriais",
+  "description": "Sistema para gestão em tempo real de obras de pré-moldados e estrutura metálica, englobando cronograma, logística de montagem e segurança do trabalho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
